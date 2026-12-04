@@ -17,10 +17,10 @@ This project aims to forecast the concentrations of CO (Carbon Monoxide) and NO�
 
 The best model was the Random Forest Regressor for both CO(GT) and NO₂(GT).
 
-| Pollutant | MAE  | MSE  | RMSE |
+| Pollutant | MAE | MSE | RMSE |
 |-----------|------|------|------|
-| CO(GT)    | <mae_CO> | <mse_CO> | <rmse_CO> |
-| NO₂(GT)   | <mae_NO2> | <mse_NO2> | <rmse_NO2> |
+| CO(GT)    | 1.0514 | 1.5152 | 1.2309 |
+| NO₂(GT)   | 13.7480 | 344.6100 | 18.5637 |
 
 ## Recommendations
 
